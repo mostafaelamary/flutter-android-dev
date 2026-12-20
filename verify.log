@@ -1,0 +1,120 @@
+host: Linux codespaces-c99e5f 6.8.0-1073-azure #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+date: Sun Dec 20 09:17:35 AM UTC 2026
+user: vscode
+flutter bin: /opt/flutter/bin/flutter
+java: openjdk version "17.0.21.1" 2026-11-17
+ANDROID_HOME=/opt/android-sdk  JAVA_HOME=/usr/local/java17
+
+===== flutter --version =====
+Flutter 3.50.3 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 493b58a7f9 (10 days ago) • 2026-12-10 11:52:49 -0800
+Engine • hash c2f14115add05f48beb96e5b5fbd13086b6e8dd7 (revision 9512202666) (10 days ago) • 2026-12-10 00:27:21.000Z
+Tools • Dart 3.14.3 • DevTools 2.61.0
+[exit_code=0]
+
+===== flutter create --project-name flutter_android_dev --org com.example --platforms android . =====
+Recreating project ....
+  android/settings.gradle.kts (created)
+  android/.gitignore (created)
+  android/gradle.properties (created)
+  android/gradle/wrapper/gradle-wrapper.properties (created)
+  android/app/src/profile/AndroidManifest.xml (created)
+  android/app/src/debug/AndroidManifest.xml (created)
+  android/app/src/main/AndroidManifest.xml (created)
+  android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png (created)
+  android/app/src/main/res/mipmap-hdpi/ic_launcher.png (created)
+  android/app/src/main/res/drawable/launch_background.xml (created)
+  android/app/src/main/res/mipmap-xhdpi/ic_launcher.png (created)
+  android/app/src/main/res/values/styles.xml (created)
+  android/app/src/main/res/values-night/styles.xml (created)
+  android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png (created)
+  android/app/src/main/res/mipmap-mdpi/ic_launcher.png (created)
+  android/app/src/main/res/drawable-v21/launch_background.xml (created)
+  README.md (created)
+  pubspec.yaml (created)
+  analysis_options.yaml (created)
+  .idea/libraries/Dart_SDK.xml (created)
+  .idea/libraries/KotlinJavaRuntime.xml (created)
+  .idea/workspace.xml (created)
+  .idea/runConfigurations/main_dart.xml (created)
+  .idea/modules.xml (created)
+  lib/main.dart (created)
+  android/build.gradle.kts (created)
+  android/app/build.gradle.kts (created)
+  android/app/src/main/kotlin/com/example/flutter_android_dev/MainActivity.kt (created)
+  android/flutter_android_dev_android.iml (created)
+  flutter_android_dev.iml (created)
+  .gitignore (created)
+  test/widget_test.dart (created)
+Got dependencies.
+Wrote 35 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ flutter run
+
+Your application code is in ./lib/main.dart.
+
+[exit_code=0]
+
+===== flutter build apk --debug =====
+Running Gradle task 'assembleDebug'...                          
+WARNING: The SDK Manager CLI tool (sdkmanager) is deprecated. Android CLI will be used instead.
+The 'android' binary can also be found in the cmdline-tools directory, and 'android sdk' is the replacement for 'sdkmanager'.
+To learn more about the Android CLI and how to use it, see the documentation (https://d.android.com/tools/agents/android-cli)
+
+Tip: For the best experience using Android CLI with agents, we strongly recommend running android init to install the necessary skills and resources.
+
+https://dl.google.com/android/repository/android-ndk-r28c-linux.zip [###########] 100% ( 688.8 MB/ 688.8 MB) ETA: ----- 
+Unzipping ndk/28.2.13676358... [################################################] 100% (   2.1 GB/   2.1 GB) ETA: ----- 
+Running Gradle task 'assembleDebug'...                            321.0s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+[exit_code=0]
+
+===== ls build/app/outputs/flutter-apk =====
+total 154368
+drwxrwxrwx+ 2 vscode vscode      4096 Dec 20 09:23 .
+drwxrwxrwx+ 5 vscode vscode      4096 Dec 20 09:22 ..
+-rw-rw-rw-  1 vscode vscode 158056518 Dec 20 09:22 app-debug.apk
+-rw-rw-rw-  1 vscode vscode        40 Dec 20 09:23 app-debug.apk.sha1
+
+===== apk info =====
+-rw-rw-rw- 1 vscode vscode 158056518 Dec 20 09:22 build/app/outputs/flutter-apk/app-debug.apk
+[main 56dfb2c] Generate Flutter app with flutter create and verify debug APK build
+ 27 files changed, 868 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .metadata
+ create mode 100644 README.md
+ create mode 100644 analysis_options.yaml
+ create mode 100644 android/.gitignore
+ create mode 100644 android/app/build.gradle.kts
+ create mode 100644 android/app/src/debug/AndroidManifest.xml
+ create mode 100644 android/app/src/main/AndroidManifest.xml
+ create mode 100644 android/app/src/main/kotlin/com/example/flutter_android_dev/MainActivity.kt
+ create mode 100644 android/app/src/main/res/drawable-v21/launch_background.xml
+ create mode 100644 android/app/src/main/res/drawable/launch_background.xml
+ create mode 100644 android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+ create mode 100644 android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+ create mode 100644 android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+ create mode 100644 android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+ create mode 100644 android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+ create mode 100644 android/app/src/main/res/values-night/styles.xml
+ create mode 100644 android/app/src/main/res/values/styles.xml
+ create mode 100644 android/app/src/profile/AndroidManifest.xml
+ create mode 100644 android/build.gradle.kts
+ create mode 100644 android/gradle.properties
+ create mode 100644 android/gradle/wrapper/gradle-wrapper.properties
+ create mode 100644 android/settings.gradle.kts
+ create mode 100644 lib/main.dart
+ create mode 100644 pubspec.lock
+ create mode 100644 pubspec.yaml
+ create mode 100644 test/widget_test.dart
+[commit_exit=0]
+To https://github.com/mostafaelamary/flutter-android-dev
+   a848ded..56dfb2c  HEAD -> main
+[push_exit=0]
